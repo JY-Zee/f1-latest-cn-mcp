@@ -71,7 +71,7 @@ npm run start
     "f1-latest-cn": {
       "command": "node",
       "args": ["src/server.js"],
-      "cwd": "/your/path/to/f1-mcp"
+      "cwd": "/your/path/to/f1-latest-cn-mcp"
     }
   }
 }
@@ -81,7 +81,6 @@ npm run start
 
 - "查询最新 F1 新闻"
 - "查看下一页"
-- "现在几点了？"
 
 ## 目录结构
 
@@ -200,4 +199,4 @@ export const registerWeatherTool = (server) => {
 
 ## 许可证
 
-ISC
+MIT
